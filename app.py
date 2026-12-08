@@ -1,3 +1,8 @@
+from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
+from pydantic import BaseModel
+
+app = FastAPI()
 if not S:
         raise HTTPException(400, "No matches could be tested yet.")
 
